@@ -1,0 +1,3 @@
+design	baseline_R2	baseline_p	centering_R2	limma_R2	limma_p
+nested (real archive)	7.3	0.001	0.03	0	1
+crossed (synthetic)	6.87	0.001	7.32	7.32	0.001
