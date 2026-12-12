@@ -1,0 +1,11 @@
+species	group	n_species_hit	n_assigned	max_reads	top_pct	unclassified_pct	top_species
+Talaromyces islandicus	in	1	38310	38310	95.78	4.0	Talaromyces islandicus
+Penicillium camemberti	in	1	2323	2323	5.81	0.0	Penicillium camemberti
+Penicillium janthinellum	in	1	37612	37612	94.03	0.0	Penicillium janthinellum
+Mucor ambiguus	in	1	27215	27215	68.04	21.3	Mucor ambiguus
+Rhizomucor miehei	in	1	39981	39981	99.95	0.0	Rhizomucor miehei
+Nakazawaea holstii	out	55	114	11	0.03	92.8	[Candida] boidinii
+Neocallimastix californiae	out	33	39	6	0.01	55.6	Austropuccinia psidii
+Sporidiobolus salmonicolor	out	27	258	40	0.1	92.7	Rhodosporidiobolus nylandii
+Termitomyces heimii	out	21	26	5	0.01	98.5	Lyophyllum decastes
+Serendipita indica	out	12	12	1	0.0	98.8	Salmacisia buchloeana
